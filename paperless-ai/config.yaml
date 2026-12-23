@@ -1,0 +1,42 @@
+name: "Paperless-AI"
+slug: "paperless_ai"
+description: >-
+  KI-gestützte Dokumentenanalyse für Paperless-ngx: automatische Titel, Tags,
+  Entsprucht, Dokumenttyp und Datum – komplett lokal über Ollama.
+version: "1.0.0"
+url: "https://github.com/gier76/ha-paperless-ai-addon"
+arch:
+  - amd64
+  - aarch64
+dockerfile: Dockerfile
+startup: services
+boot: auto
+init: false
+ports:
+  3000/tcp: 3000
+ports_description:
+  3000/tcp: "Paperless-AI Weboberfläche"
+options:
+  paperless_api_url: "http://192.168.1.21:8011"
+  paperless_api_token: ""
+  ai_provider: "ollama"
+  ollama_api_url: "http://192.168.1.21:11434"
+  ollama_model: "qwen3:8b"
+  ollama_keep_alive: "30m"
+  ollama_num_ctx: 0
+  ollama_think: "auto"
+  ollama_unload_when_idle: true
+  rag_enabled: true
+  rag_embedding_model: "bge-m3"
+schema:
+  paperless_api_url: str
+  paperless_api_token: password
+  ai_provider: list(openai,anthropic,ollama,custom,azure)
+  ollama_api_url: str
+  ollama_model: str
+  ollama_keep_alive: str
+  ollama_num_ctx: int
+  ollama_think: list(auto,off,on,low,medium,high)
+  ollama_unload_when_idle: bool
+  rag_enabled: bool
+  rag_embedding_model: str

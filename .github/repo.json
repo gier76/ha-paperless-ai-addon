@@ -1,0 +1,8 @@
+{
+  "owner": "gier76",
+  "repo": "ha-paperless-ai-addon",
+  "url": "https://github.com/gier76/ha-paperless-ai-addon",
+  "version": "1",
+  "title": "Basti AI Add-ons",
+  "supported_architectures": ["amd64", "aarch64"]
+}
