@@ -17,7 +17,7 @@ ports:
 ports_description:
   3000/tcp: "Paperless-AI Weboberfläche"
 options:
-  paperless_api_url: "http://192.168.1.21:8011"
+  paperless_api_url: "http://192.168.1.21:8010"
   paperless_api_token: ""
   ai_provider: "ollama"
   ollama_api_url: "http://192.168.1.21:11434"
@@ -31,12 +31,12 @@ options:
 schema:
   paperless_api_url: str
   paperless_api_token: password
-  ai_provider: list(openai,anthropic,ollama,custom,azure)
+  ai_provider: list(openai|anthropic|ollama|custom|azure)
   ollama_api_url: str
   ollama_model: str
   ollama_keep_alive: str
   ollama_num_ctx: int
-  ollama_think: list(auto,off,on,low,medium,high)
+  ollama_think: list(auto|off|on|low|medium|high)
   ollama_unload_when_idle: bool
   rag_enabled: bool
   rag_embedding_model: str
