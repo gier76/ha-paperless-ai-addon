@@ -3,7 +3,7 @@ slug: "paperless_ai"
 description: >-
   KI-gestützte Dokumentenanalyse für Paperless-ngx: automatische Titel, Tags,
   Entsprucht, Dokumenttyp und Datum – komplett lokal über Ollama.
-version: "1.0.0"
+version: "1.0.1"
 url: "https://github.com/gier76/ha-paperless-ai-addon"
 arch:
   - amd64
